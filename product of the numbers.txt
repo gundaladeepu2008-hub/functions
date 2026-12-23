@@ -1,0 +1,17 @@
+#include<stdio.h>
+int main(){
+    int i=1;
+    long long product = i;
+     printf("current numbers:");
+       while(i<=15){
+        printf("%d ",i);
+        product = product*i;
+        i++;
+        if(i==6){
+            break;
+        }
+    }
+    
+    printf("current product: %lld\n",product);
+    return 0;
+}
